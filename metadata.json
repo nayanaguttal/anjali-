@@ -1,0 +1,6 @@
+{
+  "name": "CivicPath: Local Help Router",
+  "description": "An AI-powered system that analyzes citizen concerns and routes them to the correct local department with actionable next steps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
